@@ -1,7 +1,6 @@
 CMakeFiles/raytrace.dir/src/main.cc.o: \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/main.cc \
-  /Users/madelinerogers/Desktop/MR_ray_tracing/src/color.h \
-  /Users/madelinerogers/Desktop/MR_ray_tracing/src/vec3.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/rtweekend.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/cmath \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config_site \
@@ -794,4 +793,9 @@ CMakeFiles/raytrace.dir/src/main.cc.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/stack.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/print \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/unistd.h \
-  /Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/color.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/vec3.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/sphere.h
