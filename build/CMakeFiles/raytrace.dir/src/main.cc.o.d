@@ -795,6 +795,7 @@ CMakeFiles/raytrace.dir/src/main.cc.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/unistd.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/color.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/vec3.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/interval.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h \
