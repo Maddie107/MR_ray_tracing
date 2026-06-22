@@ -797,6 +797,7 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/color.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/interval.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/rtweekend.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/sphere.h \
@@ -809,9 +810,9 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
 
 /Users/madelinerogers/Desktop/MR_ray_tracing/src/rtweekend.h:
 
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/ostream.h:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config:
 
-/Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h:
+/Users/madelinerogers/Desktop/MR_ray_tracing/src/interval.h:
 
 /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h:
 
@@ -1695,6 +1696,10 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/sstream.h:
 
+/Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/ostream.h:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__functional/identity.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__concepts/equality_comparable.h:
@@ -1782,8 +1787,6 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__iterator/move_iterator.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__format/width_estimation_table.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__chrono/duration.h:
 
