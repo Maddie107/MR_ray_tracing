@@ -794,6 +794,7 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/camera.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/color.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h \
@@ -809,10 +810,6 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
 /Users/madelinerogers/Desktop/MR_ray_tracing/src/sphere.h:
 
 /Users/madelinerogers/Desktop/MR_ray_tracing/src/rtweekend.h:
-
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config:
-
-/Users/madelinerogers/Desktop/MR_ray_tracing/src/interval.h:
 
 /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h:
 
@@ -1788,6 +1785,10 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__format/width_estimation_table.h:
 
+/Users/madelinerogers/Desktop/MR_ray_tracing/src/interval.h:
+
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__config:
+
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__chrono/duration.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__iterator/istream_iterator.h:
@@ -1909,6 +1910,8 @@ CMakeFiles/raytrace.dir/src/main.cc.o: /Users/madelinerogers/Desktop/MR_ray_trac
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__fwd/tuple.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__chrono/convert_to_timespec.h:
+
+/Users/madelinerogers/Desktop/MR_ray_tracing/src/camera.h:
 
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/usr/include/c++/v1/__type_traits/datasizeof.h:
 
