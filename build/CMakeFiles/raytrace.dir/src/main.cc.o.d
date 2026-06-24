@@ -799,5 +799,6 @@ CMakeFiles/raytrace.dir/src/main.cc.o: \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/ray.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/camera.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable.h \
+  /Users/madelinerogers/Desktop/MR_ray_tracing/src/material.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/hittable_list.h \
   /Users/madelinerogers/Desktop/MR_ray_tracing/src/sphere.h
